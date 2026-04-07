@@ -1,0 +1,107 @@
+[
+  {
+    "id": "PAGE-101",
+    "title": "Shipping and Delivery",
+    "category": "Orders",
+    "keywords": ["shipping", "delivery", "order arrival", "tracking", "delayed order"],
+    "summary": "Standard shipping takes 3 to 5 business days, express shipping takes 1 to 2 business days, and tracking updates appear once the carrier scans the package.",
+    "sections": [
+      {
+        "heading": "Delivery windows",
+        "body": "Standard shipping orders usually arrive within 3 to 5 business days after dispatch. Express shipping orders usually arrive within 1 to 2 business days after dispatch. Weekend and public holiday delivery is not guaranteed."
+      },
+      {
+        "heading": "Tracking updates",
+        "body": "Tracking information becomes visible after the shipping carrier performs the first acceptance scan. If no scan appears after 24 hours from dispatch, customers should contact support with the order number."
+      },
+      {
+        "heading": "Delivery delays",
+        "body": "Weather events, address verification, and high seasonal volume can delay delivery. If a package is delayed by more than 2 business days past the expected window, support should create a carrier escalation ticket."
+      }
+    ]
+  },
+  {
+    "id": "PAGE-102",
+    "title": "Returns and Refunds",
+    "category": "Orders",
+    "keywords": ["return", "refund", "exchange", "damaged item", "wrong item"],
+    "summary": "Customers may request a return within 30 days of delivery for unused items in original condition, and approved refunds are issued to the original payment method within 5 to 7 business days after inspection.",
+    "sections": [
+      {
+        "heading": "Return window",
+        "body": "Returns are accepted within 30 calendar days from the delivery date for items that are unused, unwashed, and in original packaging."
+      },
+      {
+        "heading": "Non-returnable items",
+        "body": "Gift cards, final-sale items, and personalized products are not eligible for return unless the item arrives damaged or defective."
+      },
+      {
+        "heading": "Refund timing",
+        "body": "Once the returned item is received and passes inspection, the refund is issued to the original payment method within 5 to 7 business days. Bank processing time can extend the visible credit beyond that window."
+      }
+    ]
+  },
+  {
+    "id": "PAGE-103",
+    "title": "Account Access and Password Reset",
+    "category": "Account",
+    "keywords": ["password", "login", "sign in", "account locked", "reset email"],
+    "summary": "Customers can reset their password from the sign-in page, and accounts are temporarily locked for 15 minutes after 5 failed sign-in attempts.",
+    "sections": [
+      {
+        "heading": "Resetting a password",
+        "body": "Customers can select Forgot Password on the sign-in screen and follow the reset link sent to their registered email address. Password reset links expire after 30 minutes."
+      },
+      {
+        "heading": "Temporary account lock",
+        "body": "An account is locked for 15 minutes after 5 unsuccessful sign-in attempts. Support should not manually bypass the lock timer."
+      },
+      {
+        "heading": "Missing reset email",
+        "body": "Customers should check spam and promotions folders first. If the email still does not arrive within 10 minutes, support should confirm that the customer is using the registered email address."
+      }
+    ]
+  },
+  {
+    "id": "PAGE-104",
+    "title": "Subscription Plans and Billing",
+    "category": "Billing",
+    "keywords": ["subscription", "billing", "invoice", "plan change", "cancel plan"],
+    "summary": "Plan changes take effect immediately when upgrading, downgrades start on the next billing cycle, and customers can cancel anytime before the next renewal date.",
+    "sections": [
+      {
+        "heading": "Upgrades",
+        "body": "When a customer upgrades to a higher plan, the upgrade takes effect immediately and a prorated charge is applied for the remaining billing period."
+      },
+      {
+        "heading": "Downgrades",
+        "body": "When a customer downgrades to a lower plan, the current plan remains active until the end of the current billing cycle. The lower price begins on the next renewal date."
+      },
+      {
+        "heading": "Cancellation",
+        "body": "Customers can cancel a subscription at any time before the renewal date to avoid the next charge. Cancellation keeps the plan active until the end of the paid billing period."
+      }
+    ]
+  },
+  {
+    "id": "PAGE-105",
+    "title": "Damaged, Missing, or Incorrect Orders",
+    "category": "Orders",
+    "keywords": ["damaged", "missing item", "wrong order", "replacement", "photo proof"],
+    "summary": "Issues with damaged, missing, or incorrect items must be reported within 7 days of delivery and should include order number, item details, and clear photos when available.",
+    "sections": [
+      {
+        "heading": "Reporting timeline",
+        "body": "Customers must report damaged, missing, or incorrect items within 7 calendar days of the recorded delivery date."
+      },
+      {
+        "heading": "Required details",
+        "body": "Support should collect the order number, affected item name, quantity, and a short description of the issue. Photos are required for damaged-item claims whenever possible."
+      },
+      {
+        "heading": "Resolution options",
+        "body": "Depending on stock status and customer preference, support may offer a replacement, refund, or store credit after verification."
+      }
+    ]
+  }
+]
